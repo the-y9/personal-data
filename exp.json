@@ -1,5 +1,29 @@
 [
-    
+  
+  {
+"link": "https://www.qualityaustriacentralasia.com/",
+"image": "./img/qaca_logo.png", 
+"company": "Quality Austria Central Asia Pvt Ltd",
+"department": "Data Analytics",
+"role": "Senior Executive - Business Corp",
+"location": "Noida, India",
+"duration": "Jun 2026 – *",
+"timeline": {
+  "start": "2026-06-01",
+  "end": ""
+},
+"tags": ["Python", "Business Intelligence", "Business Strategies"],
+"techStack": ["Python", "Docker"],
+"responsibilities": [
+],
+"achievements": [
+],
+"supervisor": "Pankaj Rai, Managing Director",
+"certificateLink": "",
+"confidential": true,
+"industry": "",
+"description": ""
+},
     {
   "link": "https://www.sunworksconsultants.com",
   "image": "./img/sunworks.png", 
@@ -10,7 +34,7 @@
   "duration": "Oct 2025 – *",
   "timeline": {
     "start": "2025-10-01",
-    "end": ""
+    "end": "2026-05-31"
   },
   "tags": ["AI", "NLP", "Python", "RAG", "Ollama", "LLM", "Scrapy"],
   "techStack": ["Python", "Docker"],
