@@ -31,7 +31,7 @@
   "department": "AI/ML & Data Analytics",
   "role": "AI Engineer",
   "location": "Gurgaon, India",
-  "duration": "Oct 2025 – *",
+  "duration": "Oct 2025 – Jun 2026",
   "timeline": {
     "start": "2025-10-01",
     "end": "2026-05-31"
@@ -56,7 +56,7 @@
   "description": "AI Intern: Aug - Oct 2025 \n\n Worked on designing and deploying a RAG. Contributed to the development of an AI/ML-based recommendation system. Responsibilities included backend development using Python."
 },
 {
-      "link": "https://www.linkedin.com/company/idemiagroup/posts/?feedView=all",
+      "link": "https://unifiedmentor.com/",
       "image": "https://www.unifiedmentor.com/assets/Colored%20Logo-DMx5DaFN.png",
       "company": "Unified Mentor",
       "department": "",
@@ -84,7 +84,7 @@
         "end": "2025-05-10"
       },
       "tags": ["React.js", "FastAPI", "MS SQL", "Redux", "Hooks", "JavaScript"],
-      "description": "As a Developer Intern at IDEMIA, I am responsible for developing and maintaining dynamic, responsive user interfaces using React.js. My work includes implementing client-side routing, managing complex application state with Redux, and leveraging React Hooks to enhance performance and user experience. Additionally, I have integrated FastAPI with an MS SQL database to enable conditional rendering of data points by joining various master tables, facilitating robust and scalable backend connectivity. Used python scripts to automate data updates for test cases."
+      "description": "As a Developer Intern at IDEMIA, I was responsible for developing and maintaining dynamic, responsive user interfaces using React.js. My work included implementing client-side routing, managing complex application state with Redux, and leveraging React Hooks to enhance performance and user experience. Additionally, I had integrated FastAPI with an MS SQL database to enable conditional rendering of data points by joining various master tables, facilitating robust and scalable backend connectivity. Used python scripts to automate data updates for test cases."
   
     }
 
