@@ -1,92 +1,132 @@
 [
-  
   {
-"link": "https://www.qualityaustriacentralasia.com/",
-"image": "./img/qaca_logo.png", 
-"company": "Quality Austria Central Asia Pvt Ltd",
-"department": "Data Analytics",
-"role": "Senior Executive - Business Corp",
-"location": "Noida, India",
-"duration": "Jun 2026 – *",
-"timeline": {
-  "start": "2026-06-01",
-  "end": ""
-},
-"tags": ["Python", "Business Intelligence", "Business Strategies"],
-"techStack": ["Python", "Docker"],
-"responsibilities": [
-],
-"achievements": [
-],
-"supervisor": "Pankaj Rai, Managing Director",
-"certificateLink": "",
-"confidential": true,
-"industry": "",
-"description": ""
-},
-    {
-  "link": "https://www.sunworksconsultants.com",
-  "image": "./img/sunworks.png", 
-  "company": "Sunworks Consultants Pvt. Ltd.",
-  "department": "AI/ML & Data Analytics",
-  "role": "AI Engineer",
-  "location": "Gurgaon, India",
-  "duration": "Oct 2025 – Jun 2026",
-  "timeline": {
-    "start": "2025-10-01",
-    "end": "2026-05-31"
-  },
-  "tags": ["AI", "NLP", "Python", "RAG", "Ollama", "LLM", "Scrapy"],
-  "techStack": ["Python", "Docker"],
-  "responsibilities": [
-    "Developed backend systems for financial data analysis using Django",
-    "Built interactive dashboards for visualizing trends and patterns",
-    "Participated in report creation and user feedback sessions",
-    "Integrated AI/ML modules for predictive analysis",
-    "Collaborated with data analysts to design workflows"
-  ],
-  "achievements": [
-    "Helped deploy a Big Data dashboard system for financial insights",
-    "Streamlined multi-source data fusion across proprietary and government datasets"
-  ],
-  "supervisor": "Vikas Sharma, Managing Director",
-  "certificateLink": "https://your-drive-or-link.com/internship-certificate.pdf",
-  "confidential": true,
-  "industry": "",
-  "description": "AI Intern: Aug - Oct 2025 \n\n Worked on designing and deploying a RAG. Contributed to the development of an AI/ML-based recommendation system. Responsibilities included backend development using Python."
-},
-{
-      "link": "https://unifiedmentor.com/",
-      "image": "https://www.unifiedmentor.com/assets/Colored%20Logo-DMx5DaFN.png",
-      "company": "Unified Mentor",
-      "department": "",
-      "role": "Machine Learning Intern",
-      "location": "Gurugram, India",
-      "duration": "June 2025 – July 2025",
-      "timeline": {
-        "start": "2025-06-20",
-        "end": "2025-07-20"
-      },
-      "tags": ["Machine Learning", "Python", "FastAPI", "MLFLow", "Data Science", "SHAP" ],
-      "description": ""
-  
+    "link": "https://www.qualityaustriacentralasia.com/",
+    "image": "./img/qaca_logo.png",
+    "company": "Quality Austria Central Asia Pvt Ltd",
+    "department": "Business Corp",
+    "role": "Senior Executive, Business Corp (Business Analyst)",
+    "location": "Noida, India",
+    "duration": "Jun 2026 – Present",
+    "timeline": {
+      "start": "2026-06-01",
+      "end": ""
     },
-    {
-      "link": "https://www.linkedin.com/company/idemiagroup/posts/?feedView=all",
-      "image": "./img/Idemia_Logo.jpg",
-      "company": "IDEMIA",
-      "department": "Software for Industrial Engineering",
-      "role": "Developer Intern",
-      "location": "SEZ, Noida",
-      "duration": "March 2025 – May 2025",
-      "timeline": {
-        "start": "2025-03-11",
-        "end": "2025-05-10"
-      },
-      "tags": ["React.js", "FastAPI", "MS SQL", "Redux", "Hooks", "JavaScript"],
-      "description": "As a Developer Intern at IDEMIA, I was responsible for developing and maintaining dynamic, responsive user interfaces using React.js. My work included implementing client-side routing, managing complex application state with Redux, and leveraging React Hooks to enhance performance and user experience. Additionally, I had integrated FastAPI with an MS SQL database to enable conditional rendering of data points by joining various master tables, facilitating robust and scalable backend connectivity. Used python scripts to automate data updates for test cases."
-  
-    }
-
-  ]
-  
+    "tags": [
+      "Business Analysis",
+      "Revenue Strategy",
+      "Python",
+      "React",
+      "Cloudflare Workers",
+      "SSO"
+    ],
+    "techStack": [
+      "Python",
+      "pandas",
+      "Excel",
+      "React",
+      "Cloudflare Workers",
+      "D1",
+      "Docker"
+    ],
+    "responsibilities": [
+      "Manage revenue data and analysis that feed business strategy",
+      "Build and maintain budget-vs-actual and revenue-trend dashboards (React front end, Python data layer)",
+      "Built and run the single sign-on portal management uses to reach internal dashboards"
+    ],
+    "achievements": [
+      "Telecom revenue share and momentum analysis gained attention at circle level and fed a strategy to grow value-added services",
+      "Single sign-on platform with page-level access control, audit log and secure password resets, built from scratch on Cloudflare Workers + D1"
+    ],
+    "supervisor": "Pankaj Rai, Managing Director",
+    "certificateLink": "",
+    "confidential": true,
+    "industry": "",
+    "description": "Business analyst working with the company's revenue data and contributing to strategy. Analysed revenue trends for the telecom business, its share of total revenue and its momentum; the analysis gained attention at circle level and fed a strategy to grow value-added services. I also build the tools behind the analysis: React dashboards on Python data pipelines, and the company's single sign-on portal that gives management one secure login to its internal dashboards, with access managed down to individual pages."
+  },
+  {
+    "link": "https://www.sunworksconsultants.com",
+    "image": "./img/sunworks.png",
+    "company": "Sunworks Consultants Pvt. Ltd.",
+    "department": "AI/ML & Data Analytics",
+    "role": "AI Engineer",
+    "location": "Gurgaon, India",
+    "duration": "Aug 2025 – May 2026",
+    "timeline": {
+      "start": "2025-10-01",
+      "end": "2026-05-31"
+    },
+    "tags": [
+      "AI",
+      "NLP",
+      "Python",
+      "RAG",
+      "Ollama",
+      "LLM",
+      "Scrapy"
+    ],
+    "techStack": [
+      "Python",
+      "Docker"
+    ],
+    "responsibilities": [
+      "Developed backend systems for financial data analysis using Django",
+      "Built interactive dashboards for visualizing trends and patterns",
+      "Participated in report creation and user feedback sessions",
+      "Integrated AI/ML modules for predictive analysis",
+      "Collaborated with data analysts to design workflows"
+    ],
+    "achievements": [
+      "Helped deploy a Big Data dashboard system for financial insights",
+      "Streamlined multi-source data fusion across proprietary and government datasets"
+    ],
+    "supervisor": "Vikas Sharma, Managing Director",
+    "certificateLink": "",
+    "confidential": true,
+    "industry": "",
+    "description": "AI Intern (Aug – Oct 2025), then AI Engineer (Oct 2025 – May 2026). Designed and deployed a RAG system on local LLMs (Ollama) to answer questions over internal documents, built Django back ends for financial data analysis with the dashboards on top, and contributed to an AI/ML-based recommendation system. Wrote Scrapy crawlers to collect source data."
+  },
+  {
+    "link": "https://www.unifiedmentor.com/",
+    "image": "https://www.unifiedmentor.com/assets/Colored%20Logo-DMx5DaFN.png",
+    "company": "Unified Mentor",
+    "department": "",
+    "role": "Machine Learning Intern",
+    "location": "Gurugram, India",
+    "duration": "June 2025 – July 2025",
+    "timeline": {
+      "start": "2025-06-20",
+      "end": "2025-07-20"
+    },
+    "tags": [
+      "Machine Learning",
+      "Python",
+      "FastAPI",
+      "MLFLow",
+      "Data Science",
+      "SHAP"
+    ],
+    "description": "Built machine-learning prototypes end to end: experiment tracking with MLflow, model explanations with SHAP, and FastAPI endpoints to serve predictions."
+  },
+  {
+    "link": "https://www.linkedin.com/company/idemiagroup/posts/?feedView=all",
+    "image": "./img/Idemia_Logo.jpg",
+    "company": "IDEMIA",
+    "department": "Software for Industrial Engineering",
+    "role": "Developer Intern",
+    "location": "SEZ, Noida",
+    "duration": "March 2025 – May 2025",
+    "timeline": {
+      "start": "2025-03-11",
+      "end": "2025-05-10"
+    },
+    "tags": [
+      "React.js",
+      "FastAPI",
+      "MS SQL",
+      "Redux",
+      "Hooks",
+      "JavaScript"
+    ],
+    "description": "As a Developer Intern at IDEMIA, I was responsible for developing and maintaining dynamic, responsive user interfaces using React.js. My work included implementing client-side routing, managing complex application state with Redux, and leveraging React Hooks to enhance performance and user experience. Additionally, I had integrated FastAPI with an MS SQL database to enable conditional rendering of data points by joining various master tables, facilitating robust and scalable backend connectivity. Used python scripts to automate data updates for test cases."
+  }
+]
